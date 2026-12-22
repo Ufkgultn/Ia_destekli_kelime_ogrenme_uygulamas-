@@ -1,0 +1,1000 @@
+a|bir|tanımlık|A1
+about|hakkında|edat|A1
+above|üstünde, yukarısında|edat|A1
+across|karşısında, karşıdan karşıya|edat|A1
+action|eylem, hareket|isim|A1
+activity|etkinlik|isim|A1
+actor|aktör, erkek oyuncu|isim|A1
+actress|kadın oyuncu|isim|A1
+add|eklemek|fiil|A1
+address|adres|isim|A1
+adult|yetişkin|isim|A1
+advice|tavsiye, öğüt|isim|A1
+afraid|korkmuş|sıfat|A1
+after|sonra|edat|A1
+afternoon|öğleden sonra|isim|A1
+again|tekrar, yine|zarf|A1
+age|yaş|isim|A1
+ago|önce|zarf|A1
+agree|katılmak, aynı fikirde olmak|fiil|A1
+air|hava|isim|A1
+airport|havalimanı|isim|A1
+all|hepsi, tüm|belirteç|A1
+also|ayrıca, de/da|zarf|A1
+always|her zaman|zarf|A1
+amazing|harika, şaşırtıcı|sıfat|A1
+and|ve|bağlaç|A1
+angry|kızgın|sıfat|A1
+animal|hayvan|isim|A1
+another|başka bir, bir başkası|belirteç|A1
+answer|cevap, cevaplamak|isim|A1
+any|herhangi bir, hiç|belirteç|A1
+anyone|herhangi biri, kimse|zamir|A1
+anything|herhangi bir şey, hiçbir şey|zamir|A1
+apartment|apartman dairesi|isim|A1
+apple|elma|isim|A1
+April|nisan|isim|A1
+area|alan, bölge|isim|A1
+arm|kol|isim|A1
+around|etrafında, çevresinde|edat|A1
+arrive|varmak|fiil|A1
+art|sanat|isim|A1
+article|makale|isim|A1
+artist|sanatçı|isim|A1
+as|olarak, gibi|edat|A1
+ask|sormak, istemek|fiil|A1
+at|-de/-da|edat|A1
+August|ağustos|isim|A1
+aunt|teyze, hala, yenge|isim|A1
+autumn|sonbahar|isim|A1
+away|uzağa, uzakta|zarf|A1
+baby|bebek|isim|A1
+back|geri, sırt, arka|isim|A1
+bad|kötü|sıfat|A1
+bag|çanta|isim|A1
+ball|top|isim|A1
+banana|muz|isim|A1
+band|müzik grubu|isim|A1
+bank|banka|isim|A1
+bar|bar|isim|A1
+bath|banyo yapma, küvet|isim|A1
+bathroom|banyo|isim|A1
+be|olmak|fiil|A1
+beach|plaj, sahil|isim|A1
+beautiful|güzel|sıfat|A1
+because|çünkü|bağlaç|A1
+because of|yüzünden, nedeniyle|edat|A1
+become|olmak, haline gelmek|fiil|A1
+bed|yatak|isim|A1
+bedroom|yatak odası|isim|A1
+beer|bira|isim|A1
+before|önce|edat|A1
+begin|başlamak|fiil|A1
+beginning|başlangıç|isim|A1
+behind|arkasında|edat|A1
+believe|inanmak|fiil|A1
+below|aşağıda, altında|zarf|A1
+best|en iyi|sıfat|A1
+better|daha iyi|sıfat|A1
+between|arasında|edat|A1
+bicycle|bisiklet|isim|A1
+big|büyük|sıfat|A1
+bike|bisiklet|isim|A1
+bill|fatura, hesap|isim|A1
+bird|kuş|isim|A1
+birthday|doğum günü|isim|A1
+black|siyah|sıfat|A1
+blog|blog|isim|A1
+blonde|sarışın|sıfat|A1
+blue|mavi|sıfat|A1
+boat|tekne|isim|A1
+body|vücut, beden|isim|A1
+book|kitap|isim|A1
+boot|bot, çizme|isim|A1
+bored|sıkılmış|sıfat|A1
+boring|sıkıcı|sıfat|A1
+born|doğmuş, doğmak|fiil|A1
+both|her ikisi, ikisi de|belirteç|A1
+bottle|şişe|isim|A1
+box|kutu|isim|A1
+boy|erkek çocuk|isim|A1
+boyfriend|erkek arkadaş, sevgili|isim|A1
+bread|ekmek|isim|A1
+break|kırmak, mola|fiil|A1
+breakfast|kahvaltı|isim|A1
+bring|getirmek|fiil|A1
+brother|erkek kardeş|isim|A1
+brown|kahverengi|sıfat|A1
+build|inşa etmek|fiil|A1
+building|bina|isim|A1
+bus|otobüs|isim|A1
+business|iş, işletme|isim|A1
+busy|meşgul|sıfat|A1
+but|ama, fakat|bağlaç|A1
+butter|tereyağı|isim|A1
+buy|satın almak|fiil|A1
+by|tarafından, yanında|edat|A1
+bye|güle güle, hoşça kal|ünlem|A1
+cafe|kafe|isim|A1
+cake|pasta, kek|isim|A1
+call|aramak, çağırmak|fiil|A1
+camera|kamera, fotoğraf makinesi|isim|A1
+can|-ebilmek, yapabilmek|yardımcı fiil|A1
+cannot|-ememek, yapamamak|yardımcı fiil|A1
+capital|başkent, sermaye|isim|A1
+car|araba|isim|A1
+card|kart|isim|A1
+career|kariyer|isim|A1
+carrot|havuç|isim|A1
+carry|taşımak|fiil|A1
+cat|kedi|isim|A1
+cent|sent|isim|A1
+centre|merkez|isim|A1
+century|yüzyıl|isim|A1
+chair|sandalye|isim|A1
+change|değiştirmek, değişiklik|fiil|A1
+chart|çizelge, grafik|isim|A1
+cheap|ucuz|sıfat|A1
+check|kontrol etmek|fiil|A1
+cheese|peynir|isim|A1
+chicken|tavuk|isim|A1
+child|çocuk|isim|A1
+chocolate|çikolata|isim|A1
+choose|seçmek|fiil|A1
+cinema|sinema|isim|A1
+city|şehir|isim|A1
+class|sınıf, ders|isim|A1
+classroom|derslik|isim|A1
+clean|temiz, temizlemek|sıfat|A1
+climb|tırmanmak|fiil|A1
+clock|saat|isim|A1
+close|kapatmak|fiil|A1
+clothes|giysiler, kıyafet|isim|A1
+club|kulüp|isim|A1
+coat|palto, mont|isim|A1
+coffee|kahve|isim|A1
+cold|soğuk|sıfat|A1
+college|yüksekokul, üniversite|isim|A1
+colour|renk|isim|A1
+come|gelmek|fiil|A1
+common|yaygın, ortak|sıfat|A1
+company|şirket|isim|A1
+compare|karşılaştırmak|fiil|A1
+complete|tam, tamamlamak|sıfat|A1
+computer|bilgisayar|isim|A1
+concert|konser|isim|A1
+conversation|konuşma, sohbet|isim|A1
+cook|yemek pişirmek|fiil|A1
+cooking|yemek pişirme|isim|A1
+cool|serin, havalı|sıfat|A1
+correct|doğru, düzeltmek|sıfat|A1
+cost|maliyet, mal olmak|isim|A1
+could|-ebilirdi, yapabilirdi|yardımcı fiil|A1
+country|ülke|isim|A1
+course|kurs, ders|isim|A1
+cousin|kuzen|isim|A1
+cow|inek|isim|A1
+cream|krema|isim|A1
+create|yaratmak, oluşturmak|fiil|A1
+culture|kültür|isim|A1
+cup|fincan, bardak|isim|A1
+customer|müşteri|isim|A1
+cut|kesmek|fiil|A1
+dad|baba|isim|A1
+dance|dans, dans etmek|isim|A1
+dancer|dansçı|isim|A1
+dancing|dans etme|isim|A1
+dangerous|tehlikeli|sıfat|A1
+dark|karanlık, koyu|sıfat|A1
+date|tarih, randevu|isim|A1
+daughter|kız evlat|isim|A1
+day|gün|isim|A1
+dear|sevgili, değerli|sıfat|A1
+December|aralık|isim|A1
+decide|karar vermek|fiil|A1
+delicious|lezzetli|sıfat|A1
+describe|tanımlamak, betimlemek|fiil|A1
+description|tanım, betimleme|isim|A1
+design|tasarım, tasarlamak|isim|A1
+desk|çalışma masası|isim|A1
+detail|ayrıntı|isim|A1
+dialogue|diyalog|isim|A1
+dictionary|sözlük|isim|A1
+die|ölmek|fiil|A1
+diet|beslenme, diyet|isim|A1
+difference|fark|isim|A1
+different|farklı|sıfat|A1
+difficult|zor|sıfat|A1
+dinner|akşam yemeği|isim|A1
+dirty|kirli|sıfat|A1
+discuss|tartışmak, görüşmek|fiil|A1
+dish|yemek, tabak|isim|A1
+do|yapmak|fiil|A1
+doctor|doktor|isim|A1
+dog|köpek|isim|A1
+dollar|dolar|isim|A1
+door|kapı|isim|A1
+down|aşağı, aşağıda|zarf|A1
+downstairs|alt katta, aşağıda|zarf|A1
+draw|çizmek|fiil|A1
+dress|elbise, giyinmek|isim|A1
+drink|içecek, içmek|isim|A1
+drive|araba sürmek|fiil|A1
+driver|sürücü, şoför|isim|A1
+during|sırasında, boyunca|edat|A1
+each|her biri|belirteç|A1
+ear|kulak|isim|A1
+early|erken|sıfat|A1
+east|doğu|isim|A1
+easy|kolay|sıfat|A1
+eat|yemek yemek|fiil|A1
+egg|yumurta|isim|A1
+eight|sekiz|sayı|A1
+eighteen|on sekiz|sayı|A1
+eighty|seksen|sayı|A1
+elephant|fil|isim|A1
+eleven|on bir|sayı|A1
+else|başka|zarf|A1
+email|e-posta|isim|A1
+end|son, bitirmek|isim|A1
+enjoy|keyif almak, hoşlanmak|fiil|A1
+enough|yeterli|belirteç|A1
+euro|avro|isim|A1
+even|bile, hatta|zarf|A1
+evening|akşam|isim|A1
+event|olay, etkinlik|isim|A1
+ever|hiç, şimdiye kadar|zarf|A1
+every|her|belirteç|A1
+everybody|herkes|zamir|A1
+everyone|herkes|zamir|A1
+everything|her şey|zamir|A1
+exam|sınav|isim|A1
+example|örnek|isim|A1
+excited|heyecanlı|sıfat|A1
+exciting|heyecan verici|sıfat|A1
+exercise|egzersiz, alıştırma|isim|A1
+expensive|pahalı|sıfat|A1
+explain|açıklamak|fiil|A1
+extra|ekstra, fazladan|sıfat|A1
+eye|göz|isim|A1
+face|yüz|isim|A1
+fact|gerçek, olgu|isim|A1
+fall|düşmek|fiil|A1
+false|yanlış, sahte|sıfat|A1
+family|aile|isim|A1
+famous|ünlü|sıfat|A1
+fantastic|harika, fantastik|sıfat|A1
+far|uzak, uzakta|zarf|A1
+farm|çiftlik|isim|A1
+farmer|çiftçi|isim|A1
+fast|hızlı|sıfat|A1
+fat|şişman|sıfat|A1
+father|baba|isim|A1
+favourite|favori, en sevilen|sıfat|A1
+February|şubat|isim|A1
+feel|hissetmek|fiil|A1
+feeling|his, duygu|isim|A1
+festival|festival|isim|A1
+few|az, birkaç|belirteç|A1
+fifteen|on beş|sayı|A1
+fifth|beşinci|sayı|A1
+fifty|elli|sayı|A1
+fill|doldurmak|fiil|A1
+film|film|isim|A1
+final|son, nihai|sıfat|A1
+find|bulmak|fiil|A1
+fine|iyi, güzel|sıfat|A1
+finish|bitirmek|fiil|A1
+fire|ateş, yangın|isim|A1
+first|ilk, birinci|belirteç|A1
+fish|balık|isim|A1
+five|beş|sayı|A1
+flat|apartman dairesi, daire|isim|A1
+flight|uçuş|isim|A1
+floor|zemin, kat|isim|A1
+flower|çiçek|isim|A1
+fly|uçmak|fiil|A1
+follow|takip etmek, izlemek|fiil|A1
+food|yiyecek, gıda|isim|A1
+foot|ayak|isim|A1
+football|futbol|isim|A1
+for|için|edat|A1
+forget|unutmak|fiil|A1
+form|form, biçim|isim|A1
+forty|kırk|sayı|A1
+four|dört|sayı|A1
+fourteen|on dört|sayı|A1
+fourth|dördüncü|sayı|A1
+free|özgür, ücretsiz|sıfat|A1
+Friday|cuma|isim|A1
+friend|arkadaş|isim|A1
+friendly|arkadaş canlısı|sıfat|A1
+from|-den/-dan|edat|A1
+front|ön|isim|A1
+fruit|meyve|isim|A1
+full|dolu|sıfat|A1
+fun|eğlence|isim|A1
+funny|komik|sıfat|A1
+future|gelecek|isim|A1
+game|oyun|isim|A1
+garden|bahçe|isim|A1
+geography|coğrafya|isim|A1
+get|almak, elde etmek|fiil|A1
+girl|kız|isim|A1
+girlfriend|kız arkadaş|isim|A1
+give|vermek|fiil|A1
+glass|cam, bardak|isim|A1
+go|gitmek|fiil|A1
+good|iyi|sıfat|A1
+goodbye|hoşça kal|ünlem|A1
+grandfather|büyükbaba, dede|isim|A1
+grandmother|büyükanne, nine|isim|A1
+grandparent|büyükanne veya büyükbaba|isim|A1
+great|harika, büyük|sıfat|A1
+green|yeşil|sıfat|A1
+grey|gri|sıfat|A1
+group|grup|isim|A1
+grow|büyümek, yetiştirmek|fiil|A1
+guess|tahmin etmek, tahmin|fiil|A1
+guitar|gitar|isim|A1
+gym|spor salonu|isim|A1
+hair|saç|isim|A1
+half|yarım, yarısı|isim|A1
+hand|el|isim|A1
+happen|olmak, meydana gelmek|fiil|A1
+happy|mutlu|sıfat|A1
+hard|zor, sert|sıfat|A1
+hat|şapka|isim|A1
+hate|nefret etmek|fiil|A1
+have|sahip olmak|fiil|A1
+have to|zorunda olmak|yardımcı fiil|A1
+he|o (erkek)|zamir|A1
+head|baş, kafa|isim|A1
+health|sağlık|isim|A1
+healthy|sağlıklı|sıfat|A1
+hear|duymak, işitmek|fiil|A1
+hello|merhaba|ünlem|A1
+help|yardım etmek, yardım|fiil|A1
+her|onu, onun (kadın)|zamir|A1
+here|burada|zarf|A1
+hey|hey|ünlem|A1
+hi|selam|ünlem|A1
+high|yüksek|sıfat|A1
+him|onu, ona (erkek)|zamir|A1
+his|onun (erkek)|belirteç|A1
+history|tarih|isim|A1
+hobby|hobi|isim|A1
+holiday|tatil|isim|A1
+home|ev, yuva|isim|A1
+homework|ödev|isim|A1
+hope|umut etmek, ummak|fiil|A1
+horse|at|isim|A1
+hospital|hastane|isim|A1
+hot|sıcak|sıfat|A1
+hotel|otel|isim|A1
+hour|saat (60 dakika)|isim|A1
+house|ev|isim|A1
+how|nasıl|zarf|A1
+however|ancak, bununla birlikte|zarf|A1
+hundred|yüz (100)|sayı|A1
+hungry|aç|sıfat|A1
+husband|koca|isim|A1
+I|ben|zamir|A1
+ice|buz|isim|A1
+ice cream|dondurma|isim|A1
+idea|fikir|isim|A1
+if|eğer|bağlaç|A1
+imagine|hayal etmek|fiil|A1
+important|önemli|sıfat|A1
+improve|geliştirmek, iyileştirmek|fiil|A1
+in|içinde|edat|A1
+include|içermek|fiil|A1
+information|bilgi|isim|A1
+interest|ilgi, ilgilendirmek|isim|A1
+interested|ilgili, meraklı|sıfat|A1
+interesting|ilginç|sıfat|A1
+internet|internet|isim|A1
+interview|görüşme, röportaj|isim|A1
+into|içine|edat|A1
+introduce|tanıtmak, tanıştırmak|fiil|A1
+island|ada|isim|A1
+it|o (nesne veya hayvan)|zamir|A1
+its|onun (nesne veya hayvan)|belirteç|A1
+jacket|ceket|isim|A1
+January|ocak|isim|A1
+jeans|kot pantolon|isim|A1
+job|iş, meslek|isim|A1
+join|katılmak|fiil|A1
+journey|yolculuk|isim|A1
+juice|meyve suyu|isim|A1
+July|temmuz|isim|A1
+June|haziran|isim|A1
+just|sadece, az önce|zarf|A1
+keep|tutmak, saklamak|fiil|A1
+key|anahtar|isim|A1
+kilometre|kilometre|isim|A1
+kind|tür, çeşit|isim|A1
+kitchen|mutfak|isim|A1
+know|bilmek, tanımak|fiil|A1
+land|kara, arazi|isim|A1
+language|dil|isim|A1
+large|büyük, geniş|sıfat|A1
+last|son, geçen|belirteç|A1
+late|geç|sıfat|A1
+later|daha sonra|zarf|A1
+laugh|gülmek|fiil|A1
+learn|öğrenmek|fiil|A1
+leave|ayrılmak, bırakmak|fiil|A1
+left|sol|sıfat|A1
+leg|bacak|isim|A1
+lesson|ders|isim|A1
+let|izin vermek|fiil|A1
+letter|mektup, harf|isim|A1
+library|kütüphane|isim|A1
+lie|uzanmak, yatmak|fiil|A1
+life|yaşam, hayat|isim|A1
+light|ışık, aydınlık|isim|A1
+like|gibi, sevmek|edat|A1
+line|çizgi, hat|isim|A1
+lion|aslan|isim|A1
+list|liste|isim|A1
+listen|dinlemek|fiil|A1
+little|küçük, az|sıfat|A1
+live|yaşamak|fiil|A1
+local|yerel|sıfat|A1
+long|uzun|sıfat|A1
+look|bakmak|fiil|A1
+lose|kaybetmek|fiil|A1
+lot|çok, bir sürü|zamir|A1
+love|aşk, sevmek|isim|A1
+lunch|öğle yemeği|isim|A1
+machine|makine|isim|A1
+magazine|dergi|isim|A1
+main|ana, başlıca|sıfat|A1
+make|yapmak, üretmek|fiil|A1
+man|adam, erkek|isim|A1
+many|çok, birçok|belirteç|A1
+map|harita|isim|A1
+March|mart|isim|A1
+market|pazar, piyasa|isim|A1
+married|evli|sıfat|A1
+match|maç, eşleştirmek|isim|A1
+May|mayıs|isim|A1
+maybe|belki|zarf|A1
+me|beni, bana|zamir|A1
+meal|öğün, yemek|isim|A1
+mean|anlamına gelmek, kastetmek|fiil|A1
+meaning|anlam|isim|A1
+meat|et|isim|A1
+meet|buluşmak, tanışmak|fiil|A1
+meeting|toplantı|isim|A1
+member|üye|isim|A1
+menu|menü|isim|A1
+message|mesaj|isim|A1
+metre|metre|isim|A1
+midnight|gece yarısı|isim|A1
+mile|mil|isim|A1
+milk|süt|isim|A1
+million|milyon|sayı|A1
+minute|dakika|isim|A1
+miss|özlemek, kaçırmak|fiil|A1
+mistake|hata|isim|A1
+model|model|isim|A1
+modern|modern|sıfat|A1
+moment|an|isim|A1
+Monday|pazartesi|isim|A1
+money|para|isim|A1
+month|ay (30 gün)|isim|A1
+more|daha, daha fazla|belirteç|A1
+morning|sabah|isim|A1
+most|en çok, çoğu|belirteç|A1
+mother|anne|isim|A1
+mountain|dağ|isim|A1
+mouse|fare|isim|A1
+mouth|ağız|isim|A1
+move|hareket etmek, taşınmak|fiil|A1
+movie|film|isim|A1
+much|çok, fazla|belirteç|A1
+mum|anne|isim|A1
+museum|müze|isim|A1
+music|müzik|isim|A1
+must|zorunda olmak, -meli/-malı|yardımcı fiil|A1
+my|benim|belirteç|A1
+name|isim, ad|isim|A1
+natural|doğal|sıfat|A1
+near|yakın, yakınında|edat|A1
+need|ihtiyaç duymak|fiil|A1
+negative|olumsuz|sıfat|A1
+neighbour|komşu|isim|A1
+never|asla, hiçbir zaman|zarf|A1
+new|yeni|sıfat|A1
+news|haber|isim|A1
+newspaper|gazete|isim|A1
+next|sonraki, gelecek|sıfat|A1
+next to|yanında, bitişiğinde|edat|A1
+nice|hoş, güzel|sıfat|A1
+night|gece|isim|A1
+nine|dokuz|sayı|A1
+nineteen|on dokuz|sayı|A1
+ninety|doksan|sayı|A1
+no|hayır|ünlem|A1
+nobody|hiç kimse|zamir|A1
+no one|hiç kimse|zamir|A1
+north|kuzey|isim|A1
+nose|burun|isim|A1
+not|değil|zarf|A1
+note|not|isim|A1
+nothing|hiçbir şey|zamir|A1
+November|kasım|isim|A1
+now|şimdi|zarf|A1
+number|sayı, numara|isim|A1
+nurse|hemşire|isim|A1
+object|nesne, cisim|isim|A1
+o'clock|saat (tam saatlerde)|zarf|A1
+October|ekim|isim|A1
+of|-in/-ın (aitlik)|edat|A1
+off|kapalı, -den uzağa|zarf|A1
+office|ofis|isim|A1
+often|sık sık|zarf|A1
+oh|ah, ya|ünlem|A1
+OK|tamam|ünlem|A1
+old|yaşlı, eski|sıfat|A1
+on|üzerinde|edat|A1
+once|bir kez, bir zamanlar|zarf|A1
+one|bir (1)|sayı|A1
+onion|soğan|isim|A1
+online|çevrimiçi|sıfat|A1
+only|tek, sadece|sıfat|A1
+open|açık, açmak|sıfat|A1
+opinion|fikir, görüş|isim|A1
+opposite|karşıt, zıt|sıfat|A1
+or|veya, ya da|bağlaç|A1
+orange|portakal, turuncu|isim|A1
+order|sipariş, sıra|isim|A1
+other|diğer|sıfat|A1
+our|bizim|belirteç|A1
+out|dışarı|zarf|A1
+outside|dışarıda|zarf|A1
+over|üzerinde, bitmiş|edat|A1
+own|kendi|sıfat|A1
+page|sayfa|isim|A1
+paint|boyamak, boya|fiil|A1
+painting|tablo, resim|isim|A1
+pair|çift|isim|A1
+paper|kağıt|isim|A1
+paragraph|paragraf|isim|A1
+parent|ebeveyn|isim|A1
+park|park|isim|A1
+part|parça, bölüm|isim|A1
+partner|ortak, eş|isim|A1
+party|parti|isim|A1
+passport|pasaport|isim|A1
+past|geçmiş|sıfat|A1
+pay|ödemek|fiil|A1
+pen|tükenmez kalem|isim|A1
+pencil|kurşun kalem|isim|A1
+people|insanlar|isim|A1
+pepper|biber|isim|A1
+perfect|mükemmel|sıfat|A1
+period|dönem, süre|isim|A1
+person|kişi|isim|A1
+personal|kişisel|sıfat|A1
+phone|telefon|isim|A1
+photo|fotoğraf|isim|A1
+photograph|fotoğraf|isim|A1
+phrase|ifade, söz öbeği|isim|A1
+piano|piyano|isim|A1
+picture|resim|isim|A1
+piece|parça|isim|A1
+pig|domuz|isim|A1
+pink|pembe|sıfat|A1
+pizza|pizza|isim|A1
+place|yer|isim|A1
+plan|plan, planlamak|isim|A1
+plane|uçak|isim|A1
+plant|bitki|isim|A1
+play|oynamak, çalmak|fiil|A1
+player|oyuncu|isim|A1
+please|lütfen|ünlem|A1
+point|nokta, puan|isim|A1
+police|polis|isim|A1
+pool|havuz|isim|A1
+poor|fakir, zavallı|sıfat|A1
+popular|popüler|sıfat|A1
+positive|olumlu|sıfat|A1
+possible|mümkün|sıfat|A1
+post|posta, gönderi|isim|A1
+potato|patates|isim|A1
+pound|sterlin, pound|isim|A1
+practice|pratik, uygulama|isim|A1
+practise|pratik yapmak|fiil|A1
+prefer|tercih etmek|fiil|A1
+prepare|hazırlamak|fiil|A1
+present|şimdiki, hediye|sıfat|A1
+pretty|hoş, oldukça|sıfat|A1
+price|fiyat|isim|A1
+probably|muhtemelen|zarf|A1
+problem|sorun, problem|isim|A1
+product|ürün|isim|A1
+programme|program|isim|A1
+project|proje|isim|A1
+purple|mor|sıfat|A1
+put|koymak|fiil|A1
+quarter|çeyrek|isim|A1
+question|soru|isim|A1
+quick|hızlı, çabuk|sıfat|A1
+quickly|çabucak, hızla|zarf|A1
+quiet|sessiz|sıfat|A1
+quite|oldukça|zarf|A1
+radio|radyo|isim|A1
+rain|yağmur|isim|A1
+read|okumak|fiil|A1
+reader|okuyucu|isim|A1
+reading|okuma|isim|A1
+ready|hazır|sıfat|A1
+real|gerçek|sıfat|A1
+really|gerçekten|zarf|A1
+reason|neden, sebep|isim|A1
+red|kırmızı|sıfat|A1
+relax|rahatlamak|fiil|A1
+remember|hatırlamak|fiil|A1
+repeat|tekrarlamak|fiil|A1
+report|rapor|isim|A1
+restaurant|restoran|isim|A1
+result|sonuç|isim|A1
+return|geri dönmek, iade etmek|fiil|A1
+rice|pirinç, pilav|isim|A1
+rich|zengin|sıfat|A1
+ride|binmek, sürmek|fiil|A1
+right|doğru, sağ|sıfat|A1
+river|nehir|isim|A1
+road|yol|isim|A1
+room|oda|isim|A1
+routine|rutin|isim|A1
+rule|kural|isim|A1
+run|koşmak|fiil|A1
+sad|üzgün|sıfat|A1
+salad|salata|isim|A1
+salt|tuz|isim|A1
+same|aynı|sıfat|A1
+sandwich|sandviç|isim|A1
+Saturday|cumartesi|isim|A1
+say|söylemek|fiil|A1
+school|okul|isim|A1
+science|bilim|isim|A1
+scientist|bilim insanı|isim|A1
+sea|deniz|isim|A1
+second|ikinci, saniye|belirteç|A1
+section|bölüm, kısım|isim|A1
+see|görmek|fiil|A1
+sell|satmak|fiil|A1
+send|göndermek|fiil|A1
+sentence|cümle|isim|A1
+September|eylül|isim|A1
+seven|yedi|sayı|A1
+seventeen|on yedi|sayı|A1
+seventy|yetmiş|sayı|A1
+share|paylaşmak|fiil|A1
+she|o (kadın)|zamir|A1
+sheep|koyun|isim|A1
+shirt|gömlek|isim|A1
+shoe|ayakkabı|isim|A1
+shop|dükkan, mağaza|isim|A1
+shopping|alışveriş|isim|A1
+short|kısa|sıfat|A1
+should|-meli/-malı (tavsiye)|yardımcı fiil|A1
+show|göstermek|fiil|A1
+shower|duş|isim|A1
+sick|hasta|sıfat|A1
+similar|benzer|sıfat|A1
+sing|şarkı söylemek|fiil|A1
+singer|şarkıcı|isim|A1
+sister|kız kardeş|isim|A1
+sit|oturmak|fiil|A1
+situation|durum|isim|A1
+six|altı|sayı|A1
+sixteen|on altı|sayı|A1
+sixty|altmış|sayı|A1
+skill|beceri|isim|A1
+skirt|etek|isim|A1
+sleep|uyumak|fiil|A1
+slow|yavaş|sıfat|A1
+small|küçük|sıfat|A1
+snake|yılan|isim|A1
+snow|kar|isim|A1
+so|bu yüzden, çok|zarf|A1
+some|biraz, bazı|belirteç|A1
+somebody|birisi|zamir|A1
+someone|birisi|zamir|A1
+something|bir şey|zamir|A1
+sometimes|bazen|zarf|A1
+son|erkek evlat, oğul|isim|A1
+song|şarkı|isim|A1
+soon|yakında|zarf|A1
+sorry|üzgün, pardon|sıfat|A1
+sound|ses|isim|A1
+soup|çorba|isim|A1
+south|güney|isim|A1
+space|uzay, boşluk|isim|A1
+speak|konuşmak|fiil|A1
+special|özel|sıfat|A1
+spell|hecelemek, harf harf söylemek|fiil|A1
+spelling|yazım, heceleme|isim|A1
+spend|harcamak, geçirmek|fiil|A1
+sport|spor|isim|A1
+spring|ilkbahar|isim|A1
+stand|ayakta durmak|fiil|A1
+star|yıldız|isim|A1
+start|başlamak|fiil|A1
+statement|ifade, açıklama|isim|A1
+station|istasyon|isim|A1
+stay|kalmak|fiil|A1
+still|hâlâ|zarf|A1
+stop|durmak, durdurmak|fiil|A1
+story|hikâye, öykü|isim|A1
+street|sokak, cadde|isim|A1
+strong|güçlü|sıfat|A1
+student|öğrenci|isim|A1
+study|çalışma, ders çalışmak|isim|A1
+style|stil, tarz|isim|A1
+subject|konu, okul dersi|isim|A1
+success|başarı|isim|A1
+sugar|şeker|isim|A1
+summer|yaz|isim|A1
+sun|güneş|isim|A1
+Sunday|pazar günü|isim|A1
+sunny|güneşli|sıfat|A1
+supermarket|süpermarket|isim|A1
+sure|emin|sıfat|A1
+sweater|kazak|isim|A1
+swim|yüzmek|fiil|A1
+swimming|yüzme|isim|A1
+table|masa|isim|A1
+take|almak, götürmek|fiil|A1
+talk|konuşmak|fiil|A1
+tall|uzun boylu|sıfat|A1
+taxi|taksi|isim|A1
+tea|çay|isim|A1
+teach|öğretmek|fiil|A1
+teacher|öğretmen|isim|A1
+team|takım, ekip|isim|A1
+teenager|ergen, genç|isim|A1
+telephone|telefon|isim|A1
+television|televizyon|isim|A1
+tell|anlatmak, söylemek|fiil|A1
+ten|on|sayı|A1
+tennis|tenis|isim|A1
+terrible|korkunç, berbat|sıfat|A1
+test|test, sınav|isim|A1
+text|metin|isim|A1
+than|-den daha|bağlaç|A1
+thank|teşekkür etmek|fiil|A1
+thanks|teşekkürler|ünlem|A1
+that|şu, o|belirteç|A1
+the|(belirli tanımlık)|tanımlık|A1
+theatre|tiyatro|isim|A1
+their|onların|belirteç|A1
+them|onları, onlara|zamir|A1
+then|o zaman, sonra|zarf|A1
+there|orada|zarf|A1
+they|onlar|zamir|A1
+thing|şey|isim|A1
+think|düşünmek|fiil|A1
+third|üçüncü|sayı|A1
+thirsty|susamış|sıfat|A1
+thirteen|on üç|sayı|A1
+thirty|otuz|sayı|A1
+this|bu|belirteç|A1
+thousand|bin|sayı|A1
+three|üç|sayı|A1
+through|içinden, boyunca|edat|A1
+Thursday|perşembe|isim|A1
+ticket|bilet|isim|A1
+time|zaman|isim|A1
+tired|yorgun|sıfat|A1
+title|başlık|isim|A1
+to|-e/-a, -mek/-mak|edat|A1
+today|bugün|zarf|A1
+together|birlikte|zarf|A1
+toilet|tuvalet|isim|A1
+tomato|domates|isim|A1
+tomorrow|yarın|zarf|A1
+tonight|bu gece|zarf|A1
+too|de/da, aşırı|zarf|A1
+tooth|diş|isim|A1
+topic|konu|isim|A1
+tourist|turist|isim|A1
+town|kasaba|isim|A1
+traffic|trafik|isim|A1
+train|tren|isim|A1
+travel|seyahat etmek|fiil|A1
+tree|ağaç|isim|A1
+trip|gezi, kısa yolculuk|isim|A1
+trousers|pantolon|isim|A1
+true|doğru, gerçek|sıfat|A1
+try|denemek, çabalamak|fiil|A1
+T-shirt|tişört|isim|A1
+Tuesday|salı|isim|A1
+turn|dönmek, çevirmek|fiil|A1
+TV|televizyon|isim|A1
+twelve|on iki|sayı|A1
+twenty|yirmi|sayı|A1
+twice|iki kez|zarf|A1
+two|iki|sayı|A1
+type|tür, tip|isim|A1
+umbrella|şemsiye|isim|A1
+uncle|amca, dayı, enişte|isim|A1
+under|altında|edat|A1
+understand|anlamak|fiil|A1
+university|üniversite|isim|A1
+until|-e kadar|bağlaç|A1
+up|yukarı, yukarıda|zarf|A1
+upstairs|üst katta, yukarıda|zarf|A1
+us|bizi, bize|zamir|A1
+use|kullanmak|fiil|A1
+useful|yararlı, kullanışlı|sıfat|A1
+usually|genellikle|zarf|A1
+vacation|tatil|isim|A1
+vegetable|sebze|isim|A1
+very|çok|zarf|A1
+video|video|isim|A1
+village|köy|isim|A1
+visit|ziyaret etmek, ziyaret|fiil|A1
+visitor|ziyaretçi|isim|A1
+wait|beklemek|fiil|A1
+waiter|garson|isim|A1
+wake|uyanmak|fiil|A1
+walk|yürümek|fiil|A1
+wall|duvar|isim|A1
+want|istemek|fiil|A1
+warm|ılık, sıcak|sıfat|A1
+wash|yıkamak|fiil|A1
+watch|izlemek, kol saati|fiil|A1
+water|su|isim|A1
+way|yol, yöntem|isim|A1
+we|biz|zamir|A1
+wear|giymek|fiil|A1
+weather|hava durumu|isim|A1
+website|web sitesi|isim|A1
+Wednesday|çarşamba|isim|A1
+week|hafta|isim|A1
+weekend|hafta sonu|isim|A1
+welcome|hoş geldiniz|ünlem|A1
+well|iyi, iyi şekilde|zarf|A1
+west|batı|isim|A1
+what|ne|zamir|A1
+when|ne zaman|zarf|A1
+where|nerede|zarf|A1
+which|hangi|zamir|A1
+white|beyaz|sıfat|A1
+who|kim|zamir|A1
+why|neden, niçin|zarf|A1
+wife|eş, karı|isim|A1
+will|-ecek/-acak|yardımcı fiil|A1
+win|kazanmak|fiil|A1
+window|pencere|isim|A1
+wine|şarap|isim|A1
+winter|kış|isim|A1
+with|ile|edat|A1
+without|-siz/-sız, olmadan|edat|A1
+woman|kadın|isim|A1
+wonderful|harika|sıfat|A1
+word|kelime, sözcük|isim|A1
+work|çalışmak, iş|fiil|A1
+worker|işçi, çalışan|isim|A1
+world|dünya|isim|A1
+would|-erdi/-ardı|yardımcı fiil|A1
+write|yazmak|fiil|A1
+writer|yazar|isim|A1
+writing|yazı, yazma|isim|A1
+wrong|yanlış|sıfat|A1
+yeah|evet (konuşma dili)|ünlem|A1
+year|yıl|isim|A1
+yellow|sarı|sıfat|A1
+yes|evet|ünlem|A1
+yesterday|dün|zarf|A1
+you|sen, siz|zamir|A1
+young|genç|sıfat|A1
+your|senin, sizin|belirteç|A1
+yourself|kendin|zamir|A1
+ability|yetenek, beceri|isim|A2
+able|yapabilen, muktedir|sıfat|A2
+abroad|yurt dışında|zarf|A2
+accept|kabul etmek|fiil|A2
+accident|kaza|isim|A2
+according to|-e göre|edat|A2
+achieve|başarmak, elde etmek|fiil|A2
+act|hareket etmek, rol yapmak|fiil|A2
+active|aktif, etkin|sıfat|A2
+actually|aslında|zarf|A2
+advantage|avantaj|isim|A2
+adventure|macera|isim|A2
+advertise|reklam yapmak|fiil|A2
+advertisement|reklam|isim|A2
+advertising|reklamcılık|isim|A2
+affect|etkilemek|fiil|A2
+against|karşı|edat|A2
+ah|ah|ünlem|A2
+airline|hava yolu şirketi|isim|A2
+alive|canlı, hayatta|sıfat|A2
+all right|iyi, tamam|sıfat|A2
+allow|izin vermek|fiil|A2
+almost|neredeyse|zarf|A2
+alone|yalnız|sıfat|A2
+along|boyunca|edat|A2
+already|zaten, çoktan|zarf|A2
+alternative|alternatif, seçenek|isim|A2
+although|rağmen, -se de|bağlaç|A2
+among|arasında|edat|A2
+amount|miktar|isim|A2
+ancient|antik, çok eski|sıfat|A2
+ankle|ayak bileği|isim|A2
+anybody|herhangi biri, kimse|zamir|A2
+any more|artık|zarf|A2
+anyway|her neyse, yine de|zarf|A2
+anywhere|herhangi bir yer, hiçbir yer|zarf|A2
+app|uygulama|isim|A2
+appear|görünmek, ortaya çıkmak|fiil|A2
+appearance|görünüş|isim|A2
+apply|başvurmak, uygulamak|fiil|A2
+architect|mimar|isim|A2
+architecture|mimarlık|isim|A2
+argue|tartışmak|fiil|A2
+argument|tartışma, argüman|isim|A2
+army|ordu|isim|A2
+arrange|düzenlemek, ayarlamak|fiil|A2
+arrangement|düzenleme, ayarlama|isim|A2
+asleep|uykuda|sıfat|A2
+assistant|asistan, yardımcı|isim|A2
+athlete|sporcu, atlet|isim|A2
+attack|saldırı, saldırmak|isim|A2
+attend|katılmak, devam etmek|fiil|A2
+attention|dikkat|isim|A2
+attractive|çekici|sıfat|A2
+audience|seyirci, dinleyici kitlesi|isim|A2
+audio|ses kaydı, sesli|isim|A2
+author|yazar|isim|A2
+available|mevcut, müsait|sıfat|A2
+average|ortalama|sıfat|A2
+avoid|kaçınmak|fiil|A2
+award|ödül|isim|A2
+awful|berbat, korkunç|sıfat|A2
+background|arka plan, geçmiş|isim|A2
+badly|kötü şekilde|zarf|A2
+baseball|beyzbol|isim|A2
+based|dayalı, merkezli|sıfat|A2
+basketball|basketbol|isim|A2
+bean|fasulye|isim|A2
+bear|ayı|isim|A2
+beef|sığır eti|isim|A2
+behave|davranmak|fiil|A2
+behaviour|davranış|isim|A2
+belong|ait olmak|fiil|A2
+belt|kemer|isim|A2
+benefit|yarar, fayda|isim|A2
+billion|milyar|sayı|A2
+bin|çöp kutusu|isim|A2
+biology|biyoloji|isim|A2
+birth|doğum|isim|A2
+biscuit|bisküvi|isim|A2
+bit|biraz, parça|isim|A2
+blood|kan|isim|A2
+blow|üflemek, esmek|fiil|A2
+board|tahta, pano|isim|A2
+boil|kaynatmak, haşlamak|fiil|A2
+bone|kemik|isim|A2
+borrow|ödünç almak|fiil|A2
+boss|patron|isim|A2
+bottom|alt, dip|isim|A2
+bowl|kâse|isim|A2
+brain|beyin|isim|A2
+bridge|köprü|isim|A2
+bright|parlak|sıfat|A2
+brilliant|zekice, mükemmel|sıfat|A2
+broken|kırık, bozuk|sıfat|A2
+brush|fırçalamak, fırça|fiil|A2
+burn|yanmak, yakmak|fiil|A2
+businessman|iş adamı|isim|A2
+button|düğme|isim|A2
+camp|kamp|isim|A2
+camping|kampçılık|isim|A2

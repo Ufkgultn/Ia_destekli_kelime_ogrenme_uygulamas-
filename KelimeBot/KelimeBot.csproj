@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7B0C6E52-4B1D-4C53-9B4E-5D2C1F0A8E31}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>KelimeBot</RootNamespace>
+    <AssemblyName>Wordlet</AssemblyName>
+    <ApplicationIcon>Kaynaklar\wordlet.ico</ApplicationIcon>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <DevExpressKlasoru>$(ProgramW6432)\DevExpress 24.1\Components\Bin\Framework</DevExpressKlasoru>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\Wordlet\</OutputPath>
+    <AllowedReferenceRelatedFileExtensions>.none</AllowedReferenceRelatedFileExtensions>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v24.1.Core, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.Charts.v24.1.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.Desktop.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.Data.Desktop.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.Data.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.DataVisualization.v24.1.Core, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.DataVisualization.v24.1.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Drawing.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.Drawing.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v24.1.Core, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.Printing.v24.1.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Sparkline.v24.1.Core, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.Sparkline.v24.1.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.Utils.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.XtraBars.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.XtraCharts.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v24.1.UI, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.XtraCharts.v24.1.UI.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.XtraEditors.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.XtraGrid.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraLayout.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.XtraLayout.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.XtraPrinting.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraTreeList.v24.1, Version=24.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>$(DevExpressKlasoru)\DevExpress.XtraTreeList.v24.1.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Data.Sqlite">
+      <HintPath>..\Kitapliklar\Microsoft.Data.Sqlite.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.batteries_v2">
+      <HintPath>..\Kitapliklar\SQLitePCLRaw.batteries_v2.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.core">
+      <HintPath>..\Kitapliklar\SQLitePCLRaw.core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="SQLitePCLRaw.provider.e_sqlite3">
+      <HintPath>..\Kitapliklar\SQLitePCLRaw.provider.e_sqlite3.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Buffers">
+      <HintPath>..\Kitapliklar\System.Buffers.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>..\Kitapliklar\System.Memory.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Numerics.Vectors">
+      <HintPath>..\Kitapliklar\System.Numerics.Vectors.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe">
+      <HintPath>..\Kitapliklar\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Ekranlar\AnaForm.Designer.cs">
+      <DependentUpon>AnaForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ekranlar\AnaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ekranlar\AyarlarEkrani.Designer.cs">
+      <DependentUpon>AyarlarEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ekranlar\AyarlarEkrani.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ekranlar\EkranTemeli.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ekranlar\IstatistikEkrani.Designer.cs">
+      <DependentUpon>IstatistikEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ekranlar\IstatistikEkrani.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ekranlar\KelimeFormu.Designer.cs">
+      <DependentUpon>KelimeFormu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ekranlar\KelimeFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ekranlar\KelimelerimEkrani.Designer.cs">
+      <DependentUpon>KelimelerimEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ekranlar\KelimelerimEkrani.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ekranlar\QuizEkrani.Designer.cs">
+      <DependentUpon>QuizEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ekranlar\QuizEkrani.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ekranlar\SohbetEkrani.Designer.cs">
+      <DependentUpon>SohbetEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ekranlar\SohbetEkrani.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Kontroller\Gorunum.cs" />
+    <Compile Include="Kontroller\SohbetAkisi.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Kontroller\SohbetOgesi.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Modeller\BotYaniti.cs" />
+    <Compile Include="Modeller\CalismaKaydi.cs" />
+    <Compile Include="Modeller\Kelime.cs" />
+    <Compile Include="Modeller\SohbetMesaji.cs" />
+    <Compile Include="Modeller\Soru.cs" />
+    <Compile Include="Modeller\VarlikTemeli.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Servisler\PdfRaporu.cs" />
+    <Compile Include="Servisler\MasaustuKisayolu.cs" />
+    <Compile Include="Modeller\BolumSonucu.cs" />
+    <Compile Include="Servisler\Yarismaci.cs" />
+    <Compile Include="Servisler\SoruFabrikasi.cs" />
+    <Compile Include="Servisler\KapismaOyunu.cs" />
+    <Compile Include="Ekranlar\KapismaEkrani.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ekranlar\KapismaEkrani.Designer.cs">
+      <DependentUpon>KapismaEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ekranlar\KartEkrani.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ekranlar\KartEkrani.Designer.cs">
+      <DependentUpon>KartEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ekranlar\WidgetFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Kontroller\KartKontrolu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Servisler\PencereYoneticisi.cs" />
+    <Compile Include="Servisler\OtomatikBaslatma.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Servisler\QuizYoneticisi.cs" />
+    <Compile Include="Servisler\SeslendirmeServisi.cs" />
+    <Compile Include="Servisler\UygulamaServisleri.cs" />
+    <Compile Include="Veri\Ayarlar.cs" />
+    <Compile Include="Veri\IDepo.cs" />
+    <Compile Include="Veri\Depolar.cs" />
+    <Compile Include="Veri\JsonDosyasi.cs" />
+    <Compile Include="Veri\SqliteDepo.cs" />
+    <Compile Include="Veri\Veritabani.cs" />
+    <Compile Include="YapayZeka\BotKomutu.cs" />
+    <Compile Include="YapayZeka\CevrimdisiServis.cs" />
+    <Compile Include="YapayZeka\GeminiServisi.cs" />
+    <Compile Include="YapayZeka\IYapayZekaServisi.cs" />
+    <Compile Include="YapayZeka\YapayZekaServisi.cs" />
+    <Compile Include="YapayZeka\YerlesikSozluk.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Kaynaklar\ayar.svg" />
+    <EmbeddedResource Include="Kaynaklar\duzenle.svg" />
+    <EmbeddedResource Include="Kaynaklar\ekle.svg" />
+    <EmbeddedResource Include="Kaynaklar\gonder.svg" />
+    <EmbeddedResource Include="Kaynaklar\grafik.svg" />
+    <EmbeddedResource Include="Kaynaklar\liste.svg" />
+    <EmbeddedResource Include="Kaynaklar\oxford1000.txt" />
+    <EmbeddedResource Include="Kaynaklar\quiz.svg" />
+    <EmbeddedResource Include="Kaynaklar\wordlet.svg" />
+    <Content Include="Kaynaklar\wordlet.ico" />
+    <EmbeddedResource Include="Kaynaklar\simsek.svg" />
+    <EmbeddedResource Include="Kaynaklar\kart.svg" />
+    <EmbeddedResource Include="Kaynaklar\onay.svg" />
+    <EmbeddedResource Include="Kaynaklar\ileri.svg" />
+    <EmbeddedResource Include="Kaynaklar\geri.svg" />
+    <EmbeddedResource Include="Kaynaklar\igne.svg" />
+    <EmbeddedResource Include="Kaynaklar\kapat.svg" />
+    <EmbeddedResource Include="Kaynaklar\robot.svg" />
+    <EmbeddedResource Include="Kaynaklar\ses.svg" />
+    <EmbeddedResource Include="Kaynaklar\sil.svg" />
+    <EmbeddedResource Include="Kaynaklar\sohbet.svg" />
+    <EmbeddedResource Include="Kaynaklar\sozluk.txt" />
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <None Include="app.config" />
+    <None Include="..\Kitapliklar\e_sqlite3.dll">
+      <Link>e_sqlite3.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

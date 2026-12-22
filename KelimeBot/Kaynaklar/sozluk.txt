@@ -1,0 +1,48 @@
+apple|elma|isim|A1|yiyecek|ˈæp.əl|I eat an apple every day.|Her gün bir elma yerim.
+bread|ekmek|isim|A1|yiyecek|bred|We buy fresh bread every morning.|Her sabah taze ekmek alırız.
+water|su|isim|A1|yiyecek|ˈwɔː.tər|Can I have a glass of water?|Bir bardak su alabilir miyim?
+cheese|peynir|isim|A1|yiyecek|tʃiːz|This cheese is very salty.|Bu peynir çok tuzlu.
+breakfast|kahvaltı|isim|A1|yiyecek|ˈbrek.fəst|I have breakfast at eight.|Saat sekizde kahvaltı yaparım.
+delicious|lezzetli|sıfat|A2|yiyecek|dɪˈlɪʃ.əs|The soup was delicious.|Çorba lezzetliydi.
+recipe|yemek tarifi|isim|A2|yiyecek|ˈres.ə.pi|This recipe is easy to follow.|Bu yemek tarifini uygulamak kolay.
+ingredient|malzeme|isim|B1|yiyecek|ɪnˈɡriː.di.ənt|The main ingredient is flour.|Ana malzeme undur.
+cat|kedi|isim|A1|hayvanlar|kæt|The cat is sleeping on the sofa.|Kedi kanepede uyuyor.
+dog|köpek|isim|A1|hayvanlar|dɒɡ|My dog likes long walks.|Köpeğim uzun yürüyüşleri sever.
+bird|kuş|isim|A1|hayvanlar|bɜːd|A bird is singing outside.|Dışarıda bir kuş ötüyor.
+horse|at|isim|A1|hayvanlar|hɔːs|She can ride a horse.|O, ata binebilir.
+rabbit|tavşan|isim|A1|hayvanlar|ˈræb.ɪt|The rabbit is eating a carrot.|Tavşan havuç yiyor.
+butterfly|kelebek|isim|A2|hayvanlar|ˈbʌt.ə.flaɪ|A blue butterfly landed on the flower.|Çiçeğe mavi bir kelebek kondu.
+wild|vahşi|sıfat|A2|hayvanlar|waɪld|Lions are wild animals.|Aslanlar vahşi hayvanlardır.
+endangered|nesli tehlikede|sıfat|B2|hayvanlar|ɪnˈdeɪn.dʒəd|Pandas were once an endangered species.|Pandalar bir zamanlar nesli tehlikede olan bir türdü.
+school|okul|isim|A1|okul|skuːl|The school is near my house.|Okul evime yakın.
+teacher|öğretmen|isim|A1|okul|ˈtiː.tʃər|Our teacher speaks slowly.|Öğretmenimiz yavaş konuşur.
+book|kitap|isim|A1|okul|bʊk|I am reading a new book.|Yeni bir kitap okuyorum.
+pencil|kurşun kalem|isim|A1|okul|ˈpen.səl|Can I borrow your pencil?|Kurşun kalemini ödünç alabilir miyim?
+exam|sınav|isim|A2|okul|ɪɡˈzæm|I have an exam on Monday.|Pazartesi günü sınavım var.
+homework|ödev|isim|A1|okul|ˈhəʊm.wɜːk|She finished her homework early.|Ödevini erken bitirdi.
+learn|öğrenmek|fiil|A1|okul|lɜːn|I want to learn English.|İngilizce öğrenmek istiyorum.
+knowledge|bilgi|isim|B1|okul|ˈnɒl.ɪdʒ|Reading increases your knowledge.|Okumak bilgini artırır.
+travel|seyahat etmek|fiil|A1|seyahat|ˈtræv.əl|They travel every summer.|Her yaz seyahat ederler.
+ticket|bilet|isim|A1|seyahat|ˈtɪk.ɪt|I bought a train ticket.|Bir tren bileti aldım.
+airport|havalimanı|isim|A1|seyahat|ˈeə.pɔːt|The airport is far from the city.|Havalimanı şehirden uzak.
+luggage|bagaj|isim|A2|seyahat|ˈlʌɡ.ɪdʒ|My luggage is too heavy.|Bagajım çok ağır.
+passport|pasaport|isim|A1|seyahat|ˈpɑːs.pɔːt|Please show your passport.|Lütfen pasaportunuzu gösterin.
+map|harita|isim|A1|seyahat|mæp|Look at the map before you go.|Gitmeden önce haritaya bak.
+journey|yolculuk|isim|B1|seyahat|ˈdʒɜː.ni|The journey took six hours.|Yolculuk altı saat sürdü.
+destination|varış noktası|isim|B1|seyahat|ˌdes.tɪˈneɪ.ʃən|We reached our destination at noon.|Varış noktamıza öğlen ulaştık.
+happy|mutlu|sıfat|A1|duygular|ˈhæp.i|She looks happy today.|Bugün mutlu görünüyor.
+sad|üzgün|sıfat|A1|duygular|sæd|He was sad after the film.|Filmden sonra üzgündü.
+angry|kızgın|sıfat|A1|duygular|ˈæŋ.ɡri|Why are you angry with me?|Bana neden kızgınsın?
+tired|yorgun|sıfat|A1|duygular|taɪəd|I am too tired to cook.|Yemek yapamayacak kadar yorgunum.
+excited|heyecanlı|sıfat|A2|duygular|ɪkˈsaɪ.tɪd|The children are excited about the trip.|Çocuklar gezi için heyecanlı.
+proud|gururlu|sıfat|B1|duygular|praʊd|She was proud of her son.|Oğluyla gururluydu.
+brave|cesur|sıfat|A2|duygular|breɪv|The brave girl saved the cat.|Cesur kız kediyi kurtardı.
+confident|kendinden emin|sıfat|B1|duygular|ˈkɒn.fɪ.dənt|He is confident about the exam.|Sınav konusunda kendinden emin.
+computer|bilgisayar|isim|A1|teknoloji|kəmˈpjuː.tər|My computer is very slow.|Bilgisayarım çok yavaş.
+phone|telefon|isim|A1|teknoloji|fəʊn|Your phone is ringing.|Telefonun çalıyor.
+screen|ekran|isim|A2|teknoloji|skriːn|The screen is too bright.|Ekran çok parlak.
+keyboard|klavye|isim|A2|teknoloji|ˈkiː.bɔːd|I need a new keyboard.|Yeni bir klavyeye ihtiyacım var.
+password|şifre|isim|A2|teknoloji|ˈpɑːs.wɜːd|Never share your password.|Şifreni asla paylaşma.
+download|indirmek|fiil|A2|teknoloji|ˌdaʊnˈləʊd|You can download the file here.|Dosyayı buradan indirebilirsin.
+software|yazılım|isim|B1|teknoloji|ˈsɒft.weər|This software is free.|Bu yazılım ücretsiz.
+develop|geliştirmek|fiil|B1|teknoloji|dɪˈvel.əp|They develop mobile games.|Mobil oyunlar geliştirirler.

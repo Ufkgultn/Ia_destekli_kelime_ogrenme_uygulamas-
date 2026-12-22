@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Release derlemesi (kaynak koddan yeniden uretilir)
+/Wordlet/
+
+# Kullanici verisi
+*.db
+
+# Herkese acik depoya konmaz: DevExpress deneme dosyalari ve kisisel bilgiler
+/Kurulum/*.exe
+/Wordlet_Proje_Raporu.*

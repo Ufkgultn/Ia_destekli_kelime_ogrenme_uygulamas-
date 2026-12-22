@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<style type="text/css">.Black{fill:#727272;}.Blue{fill:#1177D7;}.Green{fill:#039C23;}.Red{fill:#D11C1C;}.Yellow{fill:#FFB115;}</style>
+<path class="Black" d="M6,3h20v26H6V3z M9,6v20h14V6H9z"/><polygon class="Green" points="11,16 13,14 15.5,16.5 20,11 22,12.8 15.6,20.6"/>
+</svg>
